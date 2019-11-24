@@ -1,0 +1,1 @@
+Die QFH-Antennen waren noch nicht auf der richtigen Frequenz. Die Schleifen mussten um 10 cm (S) bzw. 12 cm (B) gekürzt werden (Gesamtlänge). Danach war der Empfang mit ca. 10m Antennenkabel RG58 ohne Vorverstärker sehr gut (rauschfrei).
